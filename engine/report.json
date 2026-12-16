@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15 15:51 UTC",
+ "built": "2026-12-16 06:17 UTC",
  "season": 2026,
  "week": 15,
  "oos_mae_ppr": {
@@ -358,6 +358,6 @@
    "p_play": 0.331
   }
  ],
- "props_players": 72,
- "props_blended": 65
+ "props_players": 148,
+ "props_blended": 148
 }
