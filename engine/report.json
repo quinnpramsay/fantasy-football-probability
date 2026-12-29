@@ -1,304 +1,304 @@
 {
- "built": "2026-12-29 04:04 UTC",
+ "built": "2026-12-29 20:37 UTC",
  "season": 2026,
- "week": 16,
+ "week": 17,
  "oos_mae_ppr": {
-  "DST": 4.478,
+  "DST": 4.471,
   "K": 3.75,
-  "QB": 6.027,
-  "RB": 4.361,
-  "TE": 3.498,
-  "WR": 4.379
+  "QB": 6.016,
+  "RB": 4.351,
+  "TE": 3.495,
+  "WR": 4.375
  },
  "band_10_90_coverage": {
-  "QB": 0.807,
-  "RB": 0.815,
-  "WR": 0.823,
+  "QB": 0.805,
+  "RB": 0.813,
+  "WR": 0.825,
   "TE": 0.82,
-  "K": 0.799,
+  "K": 0.797,
   "DST": 0.803
  },
  "volatility_fit": {
   "k": 60.0,
-  "calibration_slope": 1.012,
-  "corr": 0.077,
-  "n_eval": 12809
+  "calibration_slope": 0.973,
+  "corr": 0.075,
+  "n_eval": 13219
  },
  "copula": {
-  "QB-QB opp": 0.123,
-  "QB-RB same": 0.054,
+  "QB-QB opp": 0.122,
+  "QB-RB same": 0.057,
   "QB-RB opp": 0.031,
-  "QB-WR opp": 0.068,
-  "QB-WR same": 0.25,
-  "QB-TE same": 0.207,
-  "QB-TE opp": 0.073,
-  "K-QB same": 0.081,
-  "K-QB opp": -0.065,
-  "DST-QB own": -0.082,
-  "DST-QB vs": -0.501,
-  "RB-RB opp": -0.064,
+  "QB-WR opp": 0.067,
+  "QB-WR same": 0.248,
+  "QB-TE same": 0.212,
+  "QB-TE opp": 0.076,
+  "K-QB same": 0.085,
+  "K-QB opp": -0.062,
+  "DST-QB own": -0.08,
+  "DST-QB vs": -0.502,
+  "RB-RB opp": -0.063,
   "RB-WR opp": 0.024,
   "RB-WR same": -0.019,
-  "RB-TE same": -0.011,
-  "RB-TE opp": 0.016,
-  "K-RB same": 0.078,
-  "K-RB opp": -0.055,
-  "DST-RB own": 0.047,
+  "RB-TE same": -0.013,
+  "RB-TE opp": 0.019,
+  "K-RB same": 0.076,
+  "K-RB opp": -0.056,
+  "DST-RB own": 0.046,
   "DST-RB vs": -0.255,
-  "RB-RB same": -0.072,
+  "RB-RB same": -0.073,
   "WR-WR opp": 0.041,
-  "WR-WR same": 0.004,
-  "TE-WR opp": 0.018,
-  "TE-WR same": -0.007,
+  "WR-WR same": 0.003,
+  "TE-WR opp": 0.02,
+  "TE-WR same": -0.01,
   "K-WR opp": -0.002,
-  "K-WR same": 0.042,
-  "DST-WR vs": -0.197,
-  "DST-WR own": -0.055,
+  "K-WR same": 0.043,
+  "DST-WR vs": -0.196,
+  "DST-WR own": -0.053,
   "TE-TE opp": 0.049,
   "K-TE same": 0.025,
-  "K-TE opp": -0.027,
+  "K-TE opp": -0.024,
   "DST-TE own": -0.053,
-  "DST-TE vs": -0.142,
-  "K-K opp": -0.119,
-  "DST-K own": 0.224,
+  "DST-TE vs": -0.143,
+  "K-K opp": -0.116,
+  "DST-K own": 0.221,
   "DST-K vs": -0.334,
-  "DST-DST opp": -0.088,
+  "DST-DST opp": -0.086,
   "TE-TE same": 0.0
  },
  "copula_fit": [
   {
    "pair": "QB-QB opp",
-   "n": 1214,
-   "empirical": 0.123,
-   "model": 0.157
+   "n": 1235,
+   "empirical": 0.122,
+   "model": 0.155
   },
   {
    "pair": "QB-RB same",
-   "n": 3633,
-   "empirical": 0.054,
-   "model": 0.042
+   "n": 3702,
+   "empirical": 0.057,
+   "model": 0.044
   },
   {
    "pair": "QB-RB opp",
-   "n": 3606,
+   "n": 3675,
    "empirical": 0.031,
    "model": 0.027
   },
   {
    "pair": "QB-WR opp",
-   "n": 5733,
-   "empirical": 0.068,
-   "model": 0.063
+   "n": 5803,
+   "empirical": 0.067,
+   "model": 0.062
   },
   {
    "pair": "QB-WR same",
-   "n": 5729,
-   "empirical": 0.25,
-   "model": 0.228
+   "n": 5800,
+   "empirical": 0.248,
+   "model": 0.226
   },
   {
    "pair": "QB-TE same",
-   "n": 2299,
-   "empirical": 0.207,
-   "model": 0.185
+   "n": 2333,
+   "empirical": 0.212,
+   "model": 0.19
   },
   {
    "pair": "QB-TE opp",
-   "n": 2290,
-   "empirical": 0.073,
+   "n": 2324,
+   "empirical": 0.076,
    "model": 0.057
   },
   {
    "pair": "K-QB same",
-   "n": 2250,
-   "empirical": 0.081,
-   "model": 0.13
+   "n": 2287,
+   "empirical": 0.085,
+   "model": 0.133
   },
   {
    "pair": "K-QB opp",
-   "n": 2251,
-   "empirical": -0.065,
-   "model": -0.058
+   "n": 2288,
+   "empirical": -0.062,
+   "model": -0.057
   },
   {
    "pair": "DST-QB own",
-   "n": 2247,
-   "empirical": -0.082,
-   "model": -0.109
+   "n": 2283,
+   "empirical": -0.08,
+   "model": -0.107
   },
   {
    "pair": "DST-QB vs",
-   "n": 2247,
-   "empirical": -0.501,
-   "model": -0.488
+   "n": 2283,
+   "empirical": -0.502,
+   "model": -0.49
   },
   {
    "pair": "RB-RB opp",
-   "n": 2688,
-   "empirical": -0.064,
+   "n": 2743,
+   "empirical": -0.063,
    "model": 0.005
   },
   {
    "pair": "RB-WR opp",
-   "n": 8507,
+   "n": 8640,
    "empirical": 0.024,
    "model": 0.011
   },
   {
    "pair": "RB-WR same",
-   "n": 8567,
+   "n": 8693,
    "empirical": -0.019,
    "model": 0.023
   },
   {
    "pair": "RB-TE same",
-   "n": 3452,
-   "empirical": -0.011,
+   "n": 3512,
+   "empirical": -0.013,
    "model": 0.014
   },
   {
    "pair": "RB-TE opp",
-   "n": 3394,
-   "empirical": 0.016,
+   "n": 3452,
+   "empirical": 0.019,
    "model": 0.01
   },
   {
    "pair": "K-RB same",
-   "n": 3352,
-   "empirical": 0.078,
-   "model": 0.101
+   "n": 3415,
+   "empirical": 0.076,
+   "model": 0.1
   },
   {
    "pair": "K-RB opp",
-   "n": 3349,
-   "empirical": -0.055,
+   "n": 3412,
+   "empirical": -0.056,
    "model": -0.01
   },
   {
    "pair": "DST-RB own",
-   "n": 3344,
-   "empirical": 0.047,
-   "model": 0.02
+   "n": 3405,
+   "empirical": 0.046,
+   "model": 0.019
   },
   {
    "pair": "DST-RB vs",
-   "n": 3344,
+   "n": 3405,
    "empirical": -0.255,
-   "model": -0.204
+   "model": -0.203
   },
   {
    "pair": "RB-RB same",
-   "n": 1386,
-   "empirical": -0.072,
-   "model": 0.062
+   "n": 1420,
+   "empirical": -0.073,
+   "model": 0.061
   },
   {
    "pair": "WR-WR opp",
-   "n": 6832,
+   "n": 6887,
    "empirical": 0.041,
-   "model": 0.025
+   "model": 0.024
   },
   {
    "pair": "WR-WR same",
-   "n": 4872,
-   "empirical": 0.004,
-   "model": 0.063
+   "n": 4901,
+   "empirical": 0.003,
+   "model": 0.062
   },
   {
    "pair": "TE-WR opp",
-   "n": 5426,
-   "empirical": 0.018,
+   "n": 5487,
+   "empirical": 0.02,
    "model": 0.023
   },
   {
    "pair": "TE-WR same",
-   "n": 5270,
-   "empirical": -0.007,
-   "model": 0.051
+   "n": 5326,
+   "empirical": -0.01,
+   "model": 0.052
   },
   {
    "pair": "K-WR opp",
-   "n": 5320,
+   "n": 5386,
    "empirical": -0.002,
    "model": -0.023
   },
   {
    "pair": "K-WR same",
-   "n": 5305,
-   "empirical": 0.042,
+   "n": 5369,
+   "empirical": 0.043,
    "model": 0.036
   },
   {
    "pair": "DST-WR vs",
-   "n": 5309,
-   "empirical": -0.197,
-   "model": -0.17
+   "n": 5372,
+   "empirical": -0.196,
+   "model": -0.169
   },
   {
    "pair": "DST-WR own",
-   "n": 5309,
-   "empirical": -0.055,
-   "model": -0.051
+   "n": 5372,
+   "empirical": -0.053,
+   "model": -0.05
   },
   {
    "pair": "TE-TE opp",
-   "n": 1101,
+   "n": 1116,
    "empirical": 0.049,
    "model": 0.021
   },
   {
    "pair": "K-TE same",
-   "n": 2136,
+   "n": 2169,
    "empirical": 0.025,
-   "model": 0.015
+   "model": 0.014
   },
   {
    "pair": "K-TE opp",
-   "n": 2125,
-   "empirical": -0.027,
+   "n": 2157,
+   "empirical": -0.024,
    "model": -0.021
   },
   {
    "pair": "DST-TE own",
-   "n": 2123,
+   "n": 2154,
    "empirical": -0.053,
-   "model": -0.055
+   "model": -0.057
   },
   {
    "pair": "DST-TE vs",
-   "n": 2123,
-   "empirical": -0.142,
+   "n": 2154,
+   "empirical": -0.143,
    "model": -0.127
   },
   {
    "pair": "K-K opp",
-   "n": 1044,
-   "empirical": -0.119,
-   "model": 0.022
+   "n": 1061,
+   "empirical": -0.116,
+   "model": 0.021
   },
   {
    "pair": "DST-K own",
-   "n": 2084,
-   "empirical": 0.224,
-   "model": 0.196
+   "n": 2117,
+   "empirical": 0.221,
+   "model": 0.194
   },
   {
    "pair": "DST-K vs",
-   "n": 2084,
+   "n": 2117,
    "empirical": -0.334,
-   "model": -0.31
+   "model": -0.309
   },
   {
    "pair": "DST-DST opp",
-   "n": 1040,
-   "empirical": -0.088,
-   "model": -0.116
+   "n": 1056,
+   "empirical": -0.086,
+   "model": -0.115
   },
   {
    "pair": "TE-TE same",
-   "n": 368,
-   "empirical": 0.048,
-   "model": 0.043
+   "n": 372,
+   "empirical": 0.057,
+   "model": 0.045
   }
  ],
  "play_probability": [
@@ -358,6 +358,6 @@
    "p_play": 0.331
   }
  ],
- "props_players": 17,
- "props_blended": 16
+ "props_players": 120,
+ "props_blended": 120
 }
